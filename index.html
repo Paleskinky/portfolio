@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f3ef">
+  <meta name="description" content="Портфолио Полины Иоселиани — graphic design, collage, posters, mixed media and visual experiments.">
+  <meta property="og:title" content="Polina Ioseliani — Graphic Design">
+  <meta property="og:description" content="Портфолио графического дизайнера. Коллажи, постеры, mixed media и визуальные эксперименты.">
+  <title>Polina Ioseliani — Graphic Design</title>
+  <style>
+    :root {
+      --paper: #f4f3ef;
+      --ink: #171717;
+      --muted: #77756f;
+      --line: rgba(23,23,23,.18);
+      --accent: #d92332;
+      --max: 1160px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: Arial, Helvetica, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    a { color: inherit; }
+    .topbar {
+      width: min(var(--max), calc(100% - 64px));
+      margin: 0 auto;
+      padding: 22px 0 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+      border-bottom: 1px solid var(--line);
+    }
+    .wordmark {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      text-decoration: none;
+    }
+    .topbar nav { display: flex; gap: 24px; flex-wrap: wrap; }
+    .topbar nav a, .contact-link {
+      font-size: 11px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      text-decoration: none;
+    }
+    .topbar nav a:hover, .contact-link:hover { color: var(--accent); }
+    main { width: min(var(--max), calc(100% - 64px)); margin: 0 auto; }
+    .hero {
+      min-height: 430px;
+      padding: 74px 0 58px;
+      display: grid;
+      grid-template-columns: 1.3fr .7fr;
+      gap: 48px;
+      align-items: end;
+    }
+    .eyebrow {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    h1 {
+      max-width: 760px;
+      margin: 0;
+      font-size: clamp(52px, 9.5vw, 128px);
+      line-height: .82;
+      letter-spacing: -.085em;
+      font-weight: 900;
+      text-transform: uppercase;
+    }
+    .hero-note {
+      max-width: 340px;
+      justify-self: end;
+      font-size: 15px;
+      line-height: 1.45;
+    }
+    .hero-note strong {
+      display: block;
+      margin-bottom: 14px;
+      font-size: 11px;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+    .hero-note p { margin: 0 0 18px; }
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 20px;
+    }
+    .skills span {
+      border: 1px solid var(--line);
+      padding: 7px 10px;
+      border-radius: 99px;
+      font-size: 10px;
+      line-height: 1;
+    }
+    .intro-strip { margin: 0 0 78px; }
+    .source-frame {
+      margin: 0;
+      overflow: hidden;
+      background: #fff;
+      border: 1px solid rgba(0,0,0,.06);
+    }
+    .source-frame a { display: block; cursor: zoom-in; }
+    .source-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 24px;
+      margin: 100px 0 24px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+    }
+    .section-number {
+      color: var(--accent);
+      font-size: 11px;
+      letter-spacing: .12em;
+    }
+    h2 {
+      margin: 0;
+      font-size: clamp(34px, 6vw, 72px);
+      line-height: .92;
+      letter-spacing: -.065em;
+      text-transform: uppercase;
+    }
+    .section-description {
+      max-width: 390px;
+      margin: 0;
+      color: #4e4c47;
+      font-size: 14px;
+      line-height: 1.55;
+    }
+    .project-frame { margin: 0; }
+    .project-caption {
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 14px 0 0;
+      color: var(--muted);
+      font-size: 11px;
+      line-height: 1.45;
+      letter-spacing: .02em;
+    }
+    .project-caption strong {
+      color: var(--ink);
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .project-caption span:last-child { text-align: right; }
+    .closing {
+      margin: 120px 0 0;
+      padding: 44px 0 28px;
+      border-top: 1px solid var(--line);
+    }
+    .closing h2 {
+      max-width: 900px;
+      font-size: clamp(42px, 8vw, 100px);
+    }
+    .closing-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 30px;
+      margin-top: 54px;
+    }
+    .closing-bottom p {
+      max-width: 440px;
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+    .contacts {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: flex-end;
+    }
+    .contacts a {
+      font-size: 13px;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 4px;
+    }
+    footer {
+      width: min(var(--max), calc(100% - 64px));
+      margin: 64px auto 0;
+      padding: 18px 0 26px;
+      display: flex;
+      justify-content: space-between;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 10px;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+    @media (max-width: 700px) {
+      .topbar, main, footer { width: calc(100% - 32px); }
+      .topbar { align-items: flex-start; }
+      .topbar nav { gap: 10px 15px; justify-content: flex-end; }
+      .topbar nav a { font-size: 9px; }
+      .wordmark { font-size: 11px; white-space: nowrap; }
+      .hero {
+        min-height: 0;
+        padding: 58px 0 42px;
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+      h1 { font-size: clamp(54px, 16vw, 94px); }
+      .hero-note { justify-self: start; max-width: 440px; }
+      .intro-strip { margin-bottom: 58px; }
+      .section-head {
+        margin-top: 70px;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 14px;
+      }
+      .section-description { font-size: 13px; }
+      .project-caption { flex-direction: column; gap: 5px; }
+      .project-caption span:last-child { text-align: left; }
+      .closing { margin-top: 82px; }
+      .closing-bottom { flex-direction: column; align-items: flex-start; margin-top: 32px; }
+      .contacts { align-items: flex-start; }
+      footer { margin-top: 42px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="wordmark" href="#top">Polina Ioseliani</a>
+    <nav aria-label="Навигация">
+      <a href="#projects">Работы</a>
+      <a href="#experiments">Эксперименты</a>
+      <a href="#contact">Контакт</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="main-title">
+      <div>
+        <p class="eyebrow">Intern / Junior Grade · Portfolio</p>
+        <h1 id="main-title">Graphic<br>Design</h1>
+      </div>
+      <div class="hero-note">
+        <strong>Полина Иоселиани · 25</strong>
+        <p>Показываю, как работаю с визуалом: от коммерческих концепций до коллажей, постеров и экспериментов с фактурой.</p>
+        <div class="skills" aria-label="Навыки">
+          <span>Adobe Photoshop</span><span>Figma</span><span>Adobe Illustrator</span>
+          <span>Collage & Poster Design</span><span>Mixed Media</span>
+          <span>Typography</span><span>Visual Storytelling</span>
+          <span>Stop-motion</span><span>Presentation Design</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro-strip" aria-label="Оригинальная обложка и вступление">
+      <figure class="source-frame">
+        <a href="assets/01-intro.webp" target="_blank" rel="noopener" aria-label="Открыть обложку в полном размере">
+          <img src="assets/01-intro.webp" alt="Оригинальная обложка портфолио Graphic Design: портрет, навыки и имя Полины" fetchpriority="high">
+        </a>
+      </figure>
+      <figure class="source-frame" style="margin-top:18px">
+        <a href="assets/02-transition.webp" target="_blank" rel="noopener" aria-label="Открыть вступительный фрейм в полном размере">
+          <img src="assets/02-transition.webp" alt="Вступление портфолио: приветствие, рассказ о небольшом коммерческом опыте и переход к работам" loading="lazy">
+        </a>
+      </figure>
+    </section>
+
+    <section id="projects">
+      <div class="section-head">
+        <div>
+          <p class="section-number">01 / Commercial concept</p>
+          <h2>Instagram<br>массажной студии</h2>
+        </div>
+        <p class="section-description">Концепция для привлечения молодой аудитории: гармоничные публикации в едином стиле и расслабленный диалог с потребителем.</p>
+      </div>
+      <figure class="source-frame project-frame">
+        <a href="assets/03-massage-instagram.webp" target="_blank" rel="noopener" aria-label="Открыть проект Instagram в полном размере">
+          <img src="assets/03-massage-instagram.webp" alt="Фрейм проекта: визуальная концепция Instagram студии массажа, публикации, сторис и графические элементы" loading="lazy">
+        </a>
+      </figure>
+      <div class="project-caption">
+        <strong>Instagram / Massage studio</strong>
+        <span>Визуальная система · Посты · Stories</span>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <div>
+          <p class="section-number">02 / Commercial concept</p>
+          <h2>Sushi<br>delivery</h2>
+        </div>
+        <p class="section-description">Флаеры для доставки суши: яркие, броские цвета, взаимодействие с публикой и набросок приложения для онлайн-заказа.</p>
+      </div>
+      <figure class="source-frame project-frame">
+        <a href="assets/04-sushi-delivery.webp" target="_blank" rel="noopener" aria-label="Открыть проект доставки суши в полном размере">
+          <img src="assets/04-sushi-delivery.webp" alt="Фрейм проекта доставки суши: рекламные флаеры, яркие макеты и пример интерфейса приложения для заказа" loading="lazy">
+        </a>
+      </figure>
+      <div class="project-caption">
+        <strong>Flyers / Food delivery</strong>
+        <span>Графический дизайн · Концепт приложения</span>
+      </div>
+    </section>
+
+    <section id="experiments">
+      <div class="section-head">
+        <div>
+          <p class="section-number">03 / Personal work</p>
+          <h2>Visual<br>experiments</h2>
+        </div>
+        <p class="section-description">Некоммерческие проекты — исследование цвета, света, композиции, фактур и движения. Работаю в разных стилях и люблю экспериментировать с визуальной формой.</p>
+      </div>
+      <figure class="source-frame project-frame">
+        <a href="assets/05-visual-experiments.webp" target="_blank" rel="noopener" aria-label="Открыть визуальные эксперименты в полном размере">
+          <img src="assets/05-visual-experiments.webp" alt="Цикл визуальных экспериментов с яркими фиолетовыми формами, бликами, фактурами и эффектом движения" loading="lazy">
+        </a>
+      </figure>
+      <div class="project-caption">
+        <strong>Experiments / Mixed media</strong>
+        <span>Цвет · Свет · Фактура · Движение</span>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <div>
+          <p class="section-number">04 / Poster design</p>
+          <h2>Posters<br>01</h2>
+        </div>
+        <p class="section-description">Эксперименты с коллажированием, графическими элементами и текстурами. Нарочитая небрежность и выразительная типографика.</p>
+      </div>
+      <figure class="source-frame project-frame">
+        <a href="assets/06-posters-one.webp" target="_blank" rel="noopener" aria-label="Открыть первую серию постеров в полном размере">
+          <img src="assets/06-posters-one.webp" alt="Первая серия постеров: чёрно-белый коллаж и абстрактная композиция с бликами и текстурами" loading="lazy">
+        </a>
+      </figure>
+      <div class="project-caption">
+        <strong>Poster design / Collage</strong>
+        <span>Типографика · Фактура · Композиция</span>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <div>
+          <p class="section-number">05 / Poster design</p>
+          <h2>Posters<br>02</h2>
+        </div>
+        <p class="section-description">Постеры, собранные из графических элементов и вырезок из бумажных носителей. Краткие и броские визуальные высказывания.</p>
+      </div>
+      <figure class="source-frame project-frame">
+        <a href="assets/07-posters-two.webp" target="_blank" rel="noopener" aria-label="Открыть вторую серию постеров в полном размере">
+          <img src="assets/07-posters-two.webp" alt="Вторая серия постеров: коллаж из бумажных вырезок и графическая композиция с крупной звездчатой формой" loading="lazy">
+        </a>
+      </figure>
+      <div class="project-caption">
+        <strong>Poster design / Mixed media</strong>
+        <span>Коллаж · Бумажные носители · Графика</span>
+      </div>
+    </section>
+
+    <section class="closing" id="contact">
+      <p class="section-number">06 / Thank you</p>
+      <h2>Спасибо,<br>что посмотрели.</h2>
+      <div class="closing-bottom">
+        <p>Я предоставила часть работ, чтобы показать, что умею работать в разных стилях, и с радостью адаптирую это в коммерческие проекты. Готова развиваться в дизайне вместе с вашей командой.</p>
+        <div class="contacts">
+          <a href="mailto:ficatacho@gmail.com">ficatacho@gmail.com</a>
+          <a href="https://t.me/skinheadless" target="_blank" rel="noopener">@skinheadless ↗</a>
+        </div>
+      </div>
+      <figure class="source-frame" style="margin-top:34px">
+        <a href="assets/08-outro.webp" target="_blank" rel="noopener" aria-label="Открыть оригинальный завершающий фрейм">
+          <img src="assets/08-outro.webp" alt="Оригинальный финальный фрейм портфолио со словами благодарности и контактами" loading="lazy">
+        </a>
+      </figure>
+    </section>
+  </main>
+
+  <footer>
+    <span>Polina Ioseliani</span>
+    <span>Graphic Design Portfolio · 2026</span>
+  </footer>
+</body>
+</html>
